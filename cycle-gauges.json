@@ -1,27 +1,26 @@
 {
-  "generated_utc": "2026-12-30T05:45:08+00:00",
-  "btc_usd": 48629.06,
+  "generated_utc": "2026-12-31T05:45:08+00:00",
+  "btc_usd": 51190.24,
   "pi_cycle": {
-    "ma_111": 68785.26,
-    "ma_350_x2": 141009.83,
-    "gap_pct_below_trigger": 51.22,
+    "ma_111": 68562.7,
+    "ma_350_x2": 140763.73,
+    "gap_pct_below_trigger": 51.29,
     "crossed": false
   },
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "percentile_window_days": 1460,
   "hot_percentile": 90,
   "gauges": [
     {
       "name": "Pi Cycle ratio",
-      "value": 0.4878,
-      "as_of": "2026-12-30",
-      "percentile_4y": 25.6,
+      "value": 0.4871,
+      "as_of": "2026-12-31",
+      "percentile_4y": 25.5,
       "hot": false,
-      "change_7d_pct": -1.5,
-      "change_30d_pct": -4.9,
+      "change_7d_pct": -1.4,
+      "change_30d_pct": -5.1,
       "direction_30d": "falling",
       "spark_90d": [
-        0.449,
         0.4505,
         0.452,
         0.4536,
@@ -110,21 +109,21 @@
         0.4907,
         0.4896,
         0.4886,
-        0.4878
+        0.4879,
+        0.4871
       ],
       "note": "111DMA / (350DMA x2). 1.00 is the cross. One out-of-sample success (2021)."
     },
     {
       "name": "Mayer Multiple",
-      "value": 0.7142,
-      "as_of": "2026-12-30",
-      "percentile_4y": 3.5,
+      "value": 0.7525,
+      "as_of": "2026-12-31",
+      "percentile_4y": 5.3,
       "hot": false,
-      "change_7d_pct": 4.2,
-      "change_30d_pct": -14.2,
+      "change_7d_pct": 4.8,
+      "change_30d_pct": -9.9,
       "direction_30d": "falling",
       "spark_90d": [
-        1.1839,
         1.1865,
         1.2099,
         1.198,
@@ -213,21 +212,21 @@
         0.7209,
         0.7175,
         0.7045,
-        0.7142
+        0.7335,
+        0.7525
       ],
       "note": "price / 200DMA. Conventional 2.4 threshold missed both 2021 peaks; 49% precision."
     },
     {
       "name": "2Y MA Multiplier",
-      "value": 0.1124,
-      "as_of": "2026-12-30",
-      "percentile_4y": 2.5,
+      "value": 0.1184,
+      "as_of": "2026-12-31",
+      "percentile_4y": 3.6,
       "hot": false,
-      "change_7d_pct": 4.0,
-      "change_30d_pct": -16.4,
+      "change_7d_pct": 4.6,
+      "change_30d_pct": -12.1,
       "direction_30d": "falling",
       "spark_90d": [
-        0.1905,
         0.1909,
         0.1948,
         0.1931,
@@ -316,21 +315,21 @@
         0.1136,
         0.113,
         0.1109,
-        0.1124
+        0.1155,
+        0.1184
       ],
       "note": "price / (730DMA x5). Never reached 1.0 in all of 2021."
     },
     {
       "name": "MVRV",
-      "value": 0.9746,
-      "as_of": "2026-12-29",
-      "percentile_4y": 2.2,
+      "value": 1.0113,
+      "as_of": "2026-12-30",
+      "percentile_4y": 2.7,
       "hot": false,
-      "change_7d_pct": 0.6,
-      "change_30d_pct": -13.5,
+      "change_7d_pct": 6.4,
+      "change_30d_pct": -10.2,
       "direction_30d": "falling",
       "spark_90d": [
-        1.5806,
         1.5747,
         1.5789,
         1.6111,
@@ -419,7 +418,8 @@
         0.9966,
         0.9946,
         0.9921,
-        0.9746
+        0.9746,
+        1.0113
       ],
       "note": "market cap / realised cap. Conventional 3.5 threshold missed both 2021 peaks (3.43 in April); 25% precision."
     }
